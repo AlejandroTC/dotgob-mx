@@ -34,11 +34,11 @@ Para mantener los datos actualizados este repositorio se actualiza automaticamen
 Las fuentes pasivas no garantizan un mapeo del 100% de la infraestructura interna, pero ofrecen una visión muy amplia:
 
 <!-- STATS:START -->
-- **Fecha de corte:** 01/11/2026
+- **Fecha de corte:** 01/12/2026
 
-- **Subdominios totales encontrados (Subfinder):** 17,854
+- **Subdominios totales encontrados (Subfinder):** 20,363
 
-- **Dominios activos comprobados (HTTPx):** 6,153
+- **Dominios activos comprobados (HTTPx):** 6,414
 <!-- STATS:END -->
 
 Los dominios activos, contienen portales web activos, infraestructura TI, correo, respuestas 403, 401, 5xx, configuracion inicial de servidores, errores de CDN, DNS y timeouts.
